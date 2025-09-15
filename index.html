@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">   
+
+    <!-- Animation CSS (animate.min.css) -->
+    <link rel="stylesheet" href="./stylesheet/animate.min.css" />
+
+    <!-- WOW CSS (wow.min.css) -->
+    <link rel="stylesheet" href="stylesheet/wow.min.css">
+
+    <!-- Bootstrap CSS (bootstrap.min.css) -->
+    <link rel="stylesheet" href="./stylesheet/bootstrap.min.css">
+
+    <!-- MDB CSS (mdb.min.css) -->
+    <link rel="stylesheet" href="stylesheet/mdb.min.css">
+
+    <!-- FontAwesome CSS (all.min.css) -->
+    <link rel="stylesheet" href="./stylesheet/all.min.css">
+
+    <!-- Custom CSS (style.css) -->
+    <link rel="stylesheet" href="./stylesheet/style.css">
+
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- start nav bar section  -->
+    
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <!-- Container wrapper -->
+  <div class="container-fluid">
+    <!-- Toggle button -->
+    <button
+      data-mdb-collapse-init
+      class="navbar-toggler"
+      type="button"
+      data-mdb-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Collapsible wrapper -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <!-- Navbar brand -->
+      <a class="navbar-brand mt-2 mt-lg-0" href="#">
+        <img
+          src="data:image/png;base64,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"
+          height="30"
+          alt="MDB Logo"
+          loading="lazy"
+        />
+      </a>
+      <!-- Left links -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Team</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Projects</a>
+        </li>
+      </ul>
+      <!-- Left links -->
+    </div>
+    <!-- Collapsible wrapper -->
+
+    <!-- Right elements -->
+    <div class="d-flex align-items-center">
+      <!-- Icon -->
+      <a class="text-reset me-3" href="#">
+        <i class="fas fa-shopping-cart"></i>
+      </a>
+
+      <!-- Notifications -->
+      <div class="dropdown">
+        <a
+          data-mdb-dropdown-init
+          class="text-reset me-3 dropdown-toggle hidden-arrow"
+          href="#"
+          id="navbarDropdownMenuLink"
+          role="button"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bell"></i>
+          <span class="badge rounded-pill badge-notification bg-danger">1</span>
+        </a>
+        <ul
+          class="dropdown-menu dropdown-menu-end"
+          aria-labelledby="navbarDropdownMenuLink"
+        >
+          <li>
+            <a class="dropdown-item" href="#">Some news</a>
+          </li>
+          <li>
+            <a class="dropdown-item" href="#">Another news</a>
+          </li>
+          <li>
+            <a class="dropdown-item" href="#">Something else here</a>
+          </li>
+        </ul>
+      </div>
+      <!-- Avatar -->
+      <div class="dropdown">
+        <a
+          data-mdb-dropdown-init
+          class="dropdown-toggle d-flex align-items-center hidden-arrow"
+          href="#"
+          id="navbarDropdownMenuAvatar"
+          role="button"
+          aria-expanded="false"
+        >
+          <img
+            src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp"
+            class="rounded-circle"
+            height="25"
+            alt="Black and White Portrait of a Man"
+            loading="lazy"
+          />
+        </a>
+        <ul
+          class="dropdown-menu dropdown-menu-end"
+          aria-labelledby="navbarDropdownMenuAvatar"
+        >
+          <li>
+            <a class="dropdown-item" href="#">My profile</a>
+          </li>
+          <li>
+            <a class="dropdown-item" href="#">Settings</a>
+          </li>
+          <li>
+            <a class="dropdown-item" href="#">Logout</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- Right elements -->
+  </div>
+  <!-- Container wrapper -->
+</nav>
+
+    <!-- end nav bar section  -->
+
+
+      <!-- start header section  -->
+
+      <header>
+  <!-- Background image -->
+  <div
+    class="p-5 text-center bg-image"
+    style="
+      background-image: url('https://i.pinimg.com/originals/00/cd/13/00cd131f306544a54106a8f3dc4a95a2.gif');
+      height: 400px;
+    "
+  >
+    <div class="mask" style="background-color: rgba(0, 0, 0, 0.6);">
+      <div class="d-flex justify-content-center align-items-center h-100">
+        <div class="text-white">
+          <h1 class="mb-3">Heading</h1>
+          <h4 class="mb-3">Subheading</h4>
+          <a data-mdb-ripple-init class="btn btn-outline-light btn-lg" href="#!" role="button"
+          >Call to action</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Background image -->
+</header>
+
+      <!-- start body section  -->
+
+<div class="container my-5">
+  <div class="row">
+    <div class="col-md-4">
+<div class="card">
+  <img src="https://img.freepik.com/premium-photo/wolf-face-sticker-black-background-ai_894067-6518.jpg" class="card-img-top" alt="Fissure in Sandstone"/>
+  <div class="card-body">
+    <h5 class="card-title">First Card </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>Button</a>
+  </div>
+</div>
+
+    </div>
+        <div class="col-md-4">
+<div class="card">
+  <img src="https://img.freepik.com/premium-photo/wolf-face-sticker-black-background-ai_894067-6518.jpg" class="card-img-top" alt="Fissure in Sandstone"/>
+  <div class="card-body">
+    <h5 class="card-title">Second Card </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>Button</a>
+  </div>
+</div>
+
+    </div>
+
+        <div class="col-md-4">
+<div class="card">
+  <img src="https://img.freepik.com/premium-photo/wolf-face-sticker-black-background-ai_894067-6518.jpg" class="card-img-top" alt="Fissure in Sandstone"/>
+  <div class="card-body">
+    <h5 class="card-title">Thirs Card </h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>Button</a>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+
+      <!-- end body section  -->
+
+      <!-- start footer section  -->
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    <!-- Left -->
+    <div class="me-5 d-none d-lg-block">
+      <span>Get connected with us on social networks:</span>
+    </div>
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="https://www.facebook.com/youssef.mahmoud.522361" class="me-4 text-reset">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-google"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <!-- Right -->
+  </section>
+  <!-- Section: Social media -->
+
+  <!-- Section: Links  -->
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>Company name
+          </h6>
+          <p>
+            Here you can use rows and columns to organize your footer content. Lorem ipsum
+            dolor sit amet, consectetur adipisicing elit.
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Products
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Angular</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">React</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Vue</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Laravel</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Useful links
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Pricing</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Settings</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Orders</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Help</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> New York, NY 10012, US</p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            info@example.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+          <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+        </div>
+        <!-- Grid column -->
+      </div>
+      <!-- Grid row -->
+    </div>
+  </section>
+  <!-- Section: Links  -->
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2021 Copyright:
+    <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+
+      <!-- end footer section  -->
+
+
+    
+
+    <!-- jQuery (jquery.slim.min.js) -->
+    <script src="./js/jquery.slim.min.js"></script>
+    
+    <!-- Popper (popper.min.js) -->
+    <script src="./js/popper.min.js"></script>
+    
+    <!-- Bootstrap JS (bootstrap.min.js) -->
+    <script src="./js/bootstrap.min.js"></script>
+    
+    <!-- MDB JS (mdb.min.js) -->
+    <script src="./js/mdb.min.js"></script>
+    
+    <!-- FontAwesome JS (all.min.js) -->
+    <script src="./js/all.min.js"></script>
+    
+    <!-- WOW JS (wow.min.js) -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+</body>
+</html>
